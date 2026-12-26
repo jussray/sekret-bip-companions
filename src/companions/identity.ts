@@ -16,7 +16,7 @@ export const COMPANION_DISPLAY_NAMES: Record<NamedCompanionId, string> = {
   sy:     'Sy',
   night:  'Night',
   cloud:  'Cloud',
-  ja:     'Ja',
+  ja:     'Jah',
 };
 
 export function isNamedCompanionId(value: unknown): value is NamedCompanionId {
